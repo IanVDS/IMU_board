@@ -11319,7 +11319,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "4.7k"
 			(at 324.104 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12305,7 +12305,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "300R"
 			(at 275.59 167.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14433,7 +14433,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "4.7k"
 			(at 314.96 113.0299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20961,7 +20961,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "300R"
 			(at 257.81 167.6399 0)
 			(show_name no)
 			(do_not_autoplace no)

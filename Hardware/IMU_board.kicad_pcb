@@ -325,7 +325,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "4.7k"
 			(at 0 1.17 90)
 			(layer "F.Fab")
 			(uuid "019283c8-8ecb-4816-8b1e-21b1a8fe90c0")
@@ -3120,7 +3120,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "300R"
 			(at 0 1.17 90)
 			(layer "F.Fab")
 			(uuid "86662294-0cbb-40b0-aaa3-da461e704435")
@@ -4057,7 +4057,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "300R"
 			(at 0 1.17 90)
 			(layer "F.Fab")
 			(uuid "0fd54602-d1b0-41ac-bf3c-ea6d188a627d")
@@ -13286,7 +13286,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "4.7k"
 			(at 0 1.17 90)
 			(layer "F.Fab")
 			(uuid "ba24af93-432f-426f-b37a-0d7b3df8e908")
